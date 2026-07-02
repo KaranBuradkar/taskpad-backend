@@ -6,13 +6,13 @@ import org.springframework.data.domain.Page;
 
 public interface TaskService {
 
-    TaskResponse createTask(TaskRequest request);
+    TaskResponse createTask(Long userId, TaskRequest request);
 
-    Page<TaskResponse> getAllTasks(int page, int size, String dir, String sort);
+    Page<TaskResponse> getAllTasks(Long userId, int page, int size, String dir, String sort);
 
-    TaskResponse getTaskById(Long taskId);
+    TaskResponse getTaskById(Long userId, Long taskId);
 
-    TaskResponse updateTask(Long taskId, TaskRequest request);
+    TaskResponse updateTask(Long userId, Long taskId, TaskRequest request);
 
-    void deleteTask(Long taskId);
+    void deleteTask(Long userId, Long taskId);
 }

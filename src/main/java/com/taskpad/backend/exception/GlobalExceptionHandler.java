@@ -1,5 +1,7 @@
 package com.taskpad.backend.exception;
 
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.validation.FieldError;
@@ -13,8 +15,12 @@ import java.util.Map;
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 
+    private static final Logger log = LoggerFactory.getLogger(GlobalExceptionHandler.class);
+
     @ExceptionHandler(TaskNotFoundException.class)
     public ResponseEntity<String> handleTaskNotFound(TaskNotFoundException ex) {
+        log.debug("{ 'error': 'Task not found', 'code': {}, 'message': {}}",
+                HttpStatus.BAD_REQUEST.value(), ex.getMessage());
         return ResponseEntity.badRequest().body(ex.getMessage());
     }
 
@@ -32,11 +38,15 @@ public class GlobalExceptionHandler {
             errors.put(fieldName, message);
         });
 
+        log.debug("{ 'error': 'Validation Failed', 'code': {}, 'message': {}}",
+                HttpStatus.BAD_REQUEST.value(), errors);
         return new ResponseEntity<>(errors, HttpStatus.BAD_REQUEST);
     }
 
     @ExceptionHandler(Exception.class)
-    public ResponseEntity<String> handleUnexpected(Exception e) {
+    public ResponseEntity<String> handleUnexpected(Exception ex) {
+        log.debug("{ 'error': 'Exception', 'code': {}, 'message': {}}",
+                HttpStatus.BAD_REQUEST.value(), ex.getMessage());
         return ResponseEntity.badRequest().body("Unexpected Error");
     }
 }

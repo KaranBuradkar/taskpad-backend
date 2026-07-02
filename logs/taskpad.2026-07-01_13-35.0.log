@@ -1,0 +1,4 @@
+2026-07-01 13:35:59.339 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-01 13:35:59.339 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-01 13:35:59.339 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-07-01 13:35:59.883 [http-nio-8080-exec-2] DEBUG c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}

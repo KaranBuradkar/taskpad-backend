@@ -4,15 +4,10 @@ import com.taskpad.backend.dto.TaskRequest;
 import com.taskpad.backend.dto.TaskResponse;
 import com.taskpad.backend.entity.Task;
 import org.mapstruct.Mapper;
-import org.mapstruct.factory.Mappers;
-import org.springframework.data.domain.Page;
+import org.mapstruct.ReportingPolicy;
 
-import java.util.List;
-
-@Mapper(componentModel = "spring")
+@Mapper(componentModel = "spring", unmappedTargetPolicy = ReportingPolicy.IGNORE)
 public interface TaskMapper {
-
-    TaskMapper INSTANCE = Mappers.getMapper(TaskMapper.class);
 
     Task toEntity(TaskRequest request);
 

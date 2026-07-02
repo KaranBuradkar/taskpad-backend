@@ -1,0 +1,384 @@
+2026-07-02 22:13:05.818 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 8652 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:13:05.829 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 22:13:05.829 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 22:13:07.730 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 22:13:07.869 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 107 ms. Found 3 JPA repository interfaces.
+2026-07-02 22:13:09.320 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 22:13:09.368 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:13:09.368 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:13:09.368 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:13:09.448 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3484 ms
+2026-07-02 22:13:11.039 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 22:13:11.076 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 22:13:12.452 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@25172993
+2026-07-02 22:13:12.452 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 22:13:14.798 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:13:14.908 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 22:13:15.333 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 22:13:15.476 WARN  [main] o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'webSecurityConfig' defined in file [K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes\com\taskpad\backend\config\WebSecurityConfig.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'OAuth2SuccessHandler' defined in file [K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes\com\taskpad\backend\security\OAuth2SuccessHandler.class]: Unsatisfied dependency expressed through constructor parameter 3: Error creating bean with name 'application.frontend-com.taskpad.backend.config.FrontendProperties': Could not bind properties to 'FrontendProperties' : prefix=application.frontend, ignoreInvalidFields=false, ignoreUnknownFields=true
+2026-07-02 22:13:15.476 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:13:15.482 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 22:13:15.498 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 22:13:15.501 INFO  [main] o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-07-02 22:13:15.525 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-07-02 22:13:15.541 ERROR [main] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Binding to target com.taskpad.backend.config.FrontendProperties failed:
+
+    Property: application.frontend.url
+    Value: "null"
+    Reason: must not be blank
+
+
+Action:
+
+Update your application's configuration
+
+2026-07-02 22:13:49.205 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 16868 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:13:49.208 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 22:13:49.213 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 22:13:50.902 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 22:13:50.986 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 64 ms. Found 3 JPA repository interfaces.
+2026-07-02 22:13:52.290 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 22:13:52.333 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:13:52.333 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:13:52.333 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:13:52.475 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3172 ms
+2026-07-02 22:13:53.679 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 22:13:53.731 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 22:13:54.185 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4a18e0f1
+2026-07-02 22:13:54.185 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 22:13:55.640 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:13:55.722 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 22:13:55.979 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 22:13:56.096 WARN  [main] o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'webSecurityConfig' defined in file [K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes\com\taskpad\backend\config\WebSecurityConfig.class]: Unsatisfied dependency expressed through constructor parameter 1: Error creating bean with name 'OAuth2SuccessHandler' defined in file [K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes\com\taskpad\backend\security\OAuth2SuccessHandler.class]: Unsatisfied dependency expressed through constructor parameter 3: Error creating bean with name 'application.frontend-com.taskpad.backend.config.FrontendProperties': Could not bind properties to 'FrontendProperties' : prefix=application.frontend, ignoreInvalidFields=false, ignoreUnknownFields=true
+2026-07-02 22:13:56.096 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:13:56.100 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 22:13:56.116 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 22:13:56.118 INFO  [main] o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-07-02 22:13:56.132 INFO  [main] o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-07-02 22:13:56.148 ERROR [main] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Binding to target com.taskpad.backend.config.FrontendProperties failed:
+
+    Property: application.frontend.url
+    Value: "null"
+    Reason: must not be blank
+
+
+Action:
+
+Update your application's configuration
+
+2026-07-02 22:14:53.341 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 22204 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:14:53.341 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 22:14:53.341 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 22:14:54.696 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 22:14:54.791 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 79 ms. Found 3 JPA repository interfaces.
+2026-07-02 22:14:55.866 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 22:14:55.898 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:14:55.899 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:14:55.899 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:14:56.016 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2589 ms
+2026-07-02 22:14:57.089 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 22:14:57.136 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 22:14:57.600 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ca907af
+2026-07-02 22:14:57.605 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 22:14:59.021 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:14:59.096 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 22:14:59.377 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 22:14:59.969 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 22:15:00.991 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:15:01.016 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 22:15:01.016 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 8.855 seconds (process running for 9.78)
+2026-07-02 22:15:01.029 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 22:15:13.707 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02 22:15:13.723 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-02 22:15:13.727 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-07-02 22:15:13.792 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: GET /
+2026-07-02 22:15:13.884 DEBUG [http-nio-8080-exec-1] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource  for request '/'.}
+2026-07-02 22:15:14.125 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:15:14.146 DEBUG [http-nio-8080-exec-2] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:15:27.416 DEBUG [http-nio-8080-exec-7] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/tasks
+2026-07-02 22:15:28.815 DEBUG [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:15:28.837 DEBUG [http-nio-8080-exec-4] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:27:36.105 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 22:27:36.263 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 22:27:36.415 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:27:36.548 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 22:27:36.978 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 22:27:47.610 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 19812 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:27:47.622 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 22:27:47.622 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 22:27:49.508 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 22:27:49.603 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 83 ms. Found 3 JPA repository interfaces.
+2026-07-02 22:27:50.964 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 22:27:50.998 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:27:51.004 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:27:51.004 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:27:51.094 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3359 ms
+2026-07-02 22:27:52.377 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 22:27:52.437 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 22:27:53.871 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e64ae1a
+2026-07-02 22:27:53.887 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 22:27:56.268 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:27:56.356 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 22:27:56.683 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 22:27:57.379 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 22:27:58.494 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:27:58.525 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 22:27:58.529 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 12.431 seconds (process running for 13.65)
+2026-07-02 22:27:58.540 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 22:28:07.063 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02 22:28:07.063 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-02 22:28:07.072 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 9 ms
+2026-07-02 22:28:07.138 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/tasks
+2026-07-02 22:28:07.223 DEBUG [http-nio-8080-exec-1] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource api/v1/tasks for request '/api/v1/tasks'.}
+2026-07-02 22:28:07.722 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:28:07.730 DEBUG [http-nio-8080-exec-2] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:28:54.231 DEBUG [http-nio-8080-exec-3] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/tasks
+2026-07-02 22:28:54.258 DEBUG [http-nio-8080-exec-3] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource api/v1/tasks for request '/api/v1/tasks'.}
+2026-07-02 22:28:54.312 DEBUG [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:28:54.328 DEBUG [http-nio-8080-exec-4] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:38:34.837 DEBUG [http-nio-8080-exec-7] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/tasks
+2026-07-02 22:38:35.184 DEBUG [http-nio-8080-exec-7] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource api/v1/tasks for request '/api/v1/tasks'.}
+2026-07-02 22:38:35.356 DEBUG [http-nio-8080-exec-9] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:38:35.369 DEBUG [http-nio-8080-exec-9] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:38:41.940 DEBUG [http-nio-8080-exec-10] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:38:44.295 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:38:44.307 DEBUG [http-nio-8080-exec-1] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:41:28.959 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:41:41.051 DEBUG [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - incoming request: POST /api/v1/u/1/tasks
+2026-07-02 22:42:08.342 DEBUG [http-nio-8080-exec-5] c.t.backend.security.JwtAuthFilter - incoming request: POST /api/v1/u/1/tasks
+2026-07-02 22:42:12.793 DEBUG [http-nio-8080-exec-8] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:42:19.413 DEBUG [http-nio-8080-exec-7] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:42:19.517 DEBUG [http-nio-8080-exec-9] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:42:19.540 DEBUG [http-nio-8080-exec-9] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:45:08.492 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 22:45:08.568 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 22:45:08.626 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:45:08.676 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 22:45:08.727 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 22:45:54.509 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 21452 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:45:54.515 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 22:45:54.517 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 22:45:56.595 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 22:45:56.703 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 88 ms. Found 3 JPA repository interfaces.
+2026-07-02 22:45:58.403 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 22:45:58.436 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:45:58.443 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:45:58.445 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:45:58.545 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3900 ms
+2026-07-02 22:45:59.962 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 22:46:00.030 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 22:46:01.210 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e64ae1a
+2026-07-02 22:46:01.217 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 22:46:03.394 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:46:03.501 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 22:46:03.920 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 22:46:04.519 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 22:46:05.856 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:46:05.887 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 22:46:05.900 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 13.274 seconds (process running for 15.1)
+2026-07-02 22:46:05.908 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 22:46:13.475 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02 22:46:13.477 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-02 22:46:13.480 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-07-02 22:46:13.581 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:46:16.234 DEBUG [http-nio-8080-exec-3] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:46:16.265 DEBUG [http-nio-8080-exec-3] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:46:20.878 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:46:26.179 DEBUG [http-nio-8080-exec-5] c.t.backend.security.JwtAuthFilter - incoming request: POST /api/v1/u/1/tasks
+2026-07-02 22:47:39.298 DEBUG [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - incoming request: POST /api/v1/u/1/tasks
+2026-07-02 22:47:44.073 DEBUG [http-nio-8080-exec-8] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:47:58.714 DEBUG [http-nio-8080-exec-10] c.t.backend.security.JwtAuthFilter - incoming request: PUT /api/v1/u/1/tasks
+2026-07-02 22:47:58.718 DEBUG [http-nio-8080-exec-10] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': Request method 'PUT' is not supported}
+2026-07-02 22:48:27.574 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: PUT /api/v1/u/1/tasks/2
+2026-07-02 22:48:34.058 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks/2
+2026-07-02 22:48:38.761 DEBUG [http-nio-8080-exec-5] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:49:02.026 DEBUG [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:49:02.135 DEBUG [http-nio-8080-exec-7] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:49:02.182 DEBUG [http-nio-8080-exec-7] c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
+2026-07-02 22:50:42.093 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 22:50:42.105 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 22:50:42.121 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:50:42.140 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 22:50:42.194 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 22:50:49.854 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 4884 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:50:49.858 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 22:50:49.858 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 22:50:51.149 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 22:50:51.207 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 51 ms. Found 3 JPA repository interfaces.
+2026-07-02 22:50:52.223 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 22:50:52.257 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:50:52.265 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:50:52.265 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:50:52.332 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2385 ms
+2026-07-02 22:50:53.390 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 22:50:53.431 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 22:50:54.439 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2e64ae1a
+2026-07-02 22:50:54.439 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 22:50:56.139 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:50:56.205 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 22:50:56.505 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 22:50:57.018 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 22:50:57.897 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:50:57.923 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 22:50:57.929 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 9.136 seconds (process running for 9.896)
+2026-07-02 22:50:57.935 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 22:51:02.929 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02 22:51:02.929 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-02 22:51:02.930 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-07-02 22:51:02.989 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:51:02.989 WARN  [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - Missing Bearer token
+2026-07-02 22:51:03.061 WARN  [http-nio-8080-exec-1] c.t.b.s.JwtAuthenticationEntryPoint - Unauthorized request : GET /api/v1/u/1/tasks
+2026-07-02 22:51:03.312 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
+2026-07-02 22:51:03.314 WARN  [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - Missing Bearer token
+2026-07-02 22:51:03.314 WARN  [http-nio-8080-exec-2] c.t.b.s.JwtAuthenticationEntryPoint - Unauthorized request : GET /favicon.ico
+2026-07-02 22:52:17.425 DEBUG [http-nio-8080-exec-5] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:52:17.457 INFO  [http-nio-8080-exec-5] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 22:53:21.074 DEBUG [http-nio-8080-exec-8] c.t.backend.security.JwtAuthFilter - incoming request: POST /api/v1/u/1/tasks
+2026-07-02 22:53:21.120 INFO  [http-nio-8080-exec-8] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 22:53:27.205 DEBUG [http-nio-8080-exec-10] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:53:27.205 INFO  [http-nio-8080-exec-10] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 22:53:40.131 DEBUG [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - incoming request: DELETE /api/v1/u/1/tasks/1
+2026-07-02 22:53:40.140 INFO  [http-nio-8080-exec-2] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 22:53:44.980 DEBUG [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks/1
+2026-07-02 22:53:44.998 INFO  [http-nio-8080-exec-4] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 22:53:45.022 DEBUG [http-nio-8080-exec-4] c.t.b.e.GlobalExceptionHandler - { 'error': 'Task not found', 'code': 400, 'message': Task not found with id: 1}
+2026-07-02 22:53:50.163 DEBUG [http-nio-8080-exec-3] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 22:53:50.170 INFO  [http-nio-8080-exec-3] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 22:59:16.364 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 22:59:16.398 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 22:59:16.433 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 22:59:16.466 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 22:59:16.499 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 22:59:24.030 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 6336 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 22:59:24.030 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "prod"
+2026-07-02 22:59:26.745 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 22:59:26.752 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 22:59:26.752 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 22:59:26.862 ERROR [main] o.s.b.t.s.DeferredServletContainerInitializers - Error starting Tomcat context. Exception: org.springframework.beans.factory.UnsatisfiedDependencyException. Message: Error creating bean with name 'jwtAuthFilter' defined in file [K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes\com\taskpad\backend\security\JwtAuthFilter.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'jwtService' defined in file [K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes\com\taskpad\backend\security\JwtService.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'application.security.jwt-com.taskpad.backend.config.JwtProperties': Could not bind properties to 'JwtProperties' : prefix=application.security.jwt, ignoreInvalidFields=false, ignoreUnknownFields=true
+2026-07-02 22:59:26.895 INFO  [main] o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2026-07-02 22:59:26.925 WARN  [main] o.s.b.w.s.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Unable to start web server
+2026-07-02 22:59:26.952 ERROR [main] o.s.b.d.LoggingFailureAnalysisReporter - 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Failed to bind properties under 'application.security.jwt.access-token-expiration' to java.lang.Long:
+
+    Property: application.security.jwt.access-token-expiration
+    Value: "${ACCESS_TOKEN_EXP}"
+    Origin: class path resource [application-prod.yaml] - 39:32
+    Reason: failed to convert java.lang.String to @jakarta.validation.constraints.Min java.lang.Long (caused by java.lang.NumberFormatException: For input string: "${ACCESS_TOKEN_EXP}")
+
+Action:
+
+Update your application's configuration
+
+2026-07-02 23:00:43.530 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 20644 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 23:00:43.538 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 23:00:43.538 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 23:00:44.886 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 23:00:44.962 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 65 ms. Found 3 JPA repository interfaces.
+2026-07-02 23:00:46.014 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 23:00:46.042 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 23:00:46.046 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 23:00:46.046 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 23:00:46.109 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2496 ms
+2026-07-02 23:00:47.279 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 23:00:47.329 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 23:00:48.028 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d1d85d0
+2026-07-02 23:00:48.028 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 23:00:49.595 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 23:00:49.678 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 23:00:49.958 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 23:00:50.487 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 23:00:51.645 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 23:00:51.669 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 23:00:51.686 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 9.222 seconds (process running for 10.034)
+2026-07-02 23:00:51.694 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 23:00:58.902 INFO  [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02 23:00:58.902 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-07-02 23:00:58.902 INFO  [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2026-07-02 23:00:58.980 DEBUG [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - incoming request: GET /api/v1/u/1/tasks
+2026-07-02 23:01:00.444 INFO  [http-nio-8080-exec-1] c.t.backend.security.JwtAuthFilter - JwtAuthFilter authenticated user
+2026-07-02 23:01:13.939 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 23:01:13.939 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 23:01:13.939 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 23:01:13.951 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 23:01:13.951 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 23:06:37.798 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 15696 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 23:06:37.799 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 23:06:37.807 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 23:06:39.708 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 23:06:39.876 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 136 ms. Found 3 JPA repository interfaces.
+2026-07-02 23:06:41.749 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 23:06:41.815 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 23:06:41.822 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 23:06:41.823 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 23:06:41.971 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 4069 ms
+2026-07-02 23:06:44.475 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 23:06:44.557 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 23:06:45.594 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e451790
+2026-07-02 23:06:45.597 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 23:06:48.001 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 23:06:48.117 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 23:06:48.663 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 23:06:49.420 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 23:06:51.354 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 23:06:51.387 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 23:06:51.404 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 15.204 seconds (process running for 16.291)
+2026-07-02 23:06:51.412 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 23:07:19.086 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 23:07:19.086 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 23:07:19.086 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 23:07:19.086 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 23:07:19.102 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-07-02 23:07:25.277 INFO  [main] c.t.b.TaskpadBackendApplication - Starting TaskpadBackendApplication using Java 21.0.7 with PID 18032 (K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend\target\classes started by DELL in K:\IDE PROJECTS\intellij\TaskPad\backend\taskpad-backend)
+2026-07-02 23:07:25.285 DEBUG [main] c.t.b.TaskpadBackendApplication - Running with Spring Boot v4.1.0, Spring v7.0.8
+2026-07-02 23:07:25.285 INFO  [main] c.t.b.TaskpadBackendApplication - The following 1 profile is active: "dev"
+2026-07-02 23:07:26.694 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02 23:07:26.817 INFO  [main] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 100 ms. Found 3 JPA repository interfaces.
+2026-07-02 23:07:28.554 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-07-02 23:07:28.613 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-07-02 23:07:28.619 INFO  [main] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-07-02 23:07:28.623 INFO  [main] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.22]
+2026-07-02 23:07:28.898 INFO  [main] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3537 ms
+2026-07-02 23:07:31.230 INFO  [main] o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02 23:07:31.308 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-02 23:07:32.065 INFO  [main] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e451790
+2026-07-02 23:07:32.071 INFO  [main] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-02 23:07:34.524 INFO  [main] o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 23:07:34.673 INFO  [main] o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-07-02 23:07:35.215 DEBUG [main] c.t.backend.security.JwtAuthFilter - Filter 'jwtAuthFilter' configured for use
+2026-07-02 23:07:35.901 WARN  [main] o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02 23:07:37.966 INFO  [main] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-07-02 23:07:37.992 INFO  [main] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-07-02 23:07:38.001 INFO  [main] c.t.b.TaskpadBackendApplication - Started TaskpadBackendApplication in 13.782 seconds (process running for 14.834)
+2026-07-02 23:07:38.019 INFO  [main] c.t.b.TaskpadBackendApplication - TaskPad starts handling requests
+2026-07-02 23:07:44.297 INFO  [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-07-02 23:07:44.308 INFO  [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-07-02 23:07:44.313 INFO  [SpringApplicationShutdownHook] o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02 23:07:44.313 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-07-02 23:07:44.321 INFO  [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
