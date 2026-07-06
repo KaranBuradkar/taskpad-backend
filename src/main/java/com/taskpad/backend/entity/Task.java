@@ -27,6 +27,10 @@ public class Task {
     @Column(name = "status", nullable = false, length = 20)
     private TaskStatus status;
 
+    @Enumerated(EnumType.STRING)
+    @Column(name = "priority", nullable = false, length = 20)
+    private TaskPriority priority;
+
     @CreationTimestamp
     @Column(name = "created_at", nullable = false, updatable = false)
     private Long createdAt;
@@ -39,6 +43,7 @@ public class Task {
     public Task() {
         this.createdAt = System.currentTimeMillis();
         this.status = TaskStatus.TODO;
+        this.priority = TaskPriority.MEDIUM;
     }
 
     // Getters & Setters
@@ -81,6 +86,14 @@ public class Task {
 
     public void setStatus(TaskStatus status) {
         this.status = status;
+    }
+
+    public TaskPriority getPriority() {
+        return priority;
+    }
+
+    public void setPriority(TaskPriority priority) {
+        this.priority = priority;
     }
 
     public Long getCreatedAt() {

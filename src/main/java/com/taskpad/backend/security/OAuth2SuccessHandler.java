@@ -87,7 +87,8 @@ public class OAuth2SuccessHandler implements AuthenticationSuccessHandler {
                         "/oauth2/success?token=" +
                         accessToken +
                         "&refreshToken=" +
-                        refreshToken
+                        refreshToken +
+                        "&uId="+user.getId()
         );
     }
 }

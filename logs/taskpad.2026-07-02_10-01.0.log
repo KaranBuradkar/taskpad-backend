@@ -1,5 +1,0 @@
-2026-07-02 10:01:36.973 [http-nio-8080-exec-5] DEBUG c.t.backend.security.JwtAuthFilter - incoming request: GET /swagger-ui/index.html
-2026-07-02 10:01:37.571 [http-nio-8080-exec-5] WARN  c.t.b.s.JwtAuthenticationEntryPoint - Unauthorized request : GET /swagger-ui/index.html
-2026-07-02 10:01:37.985 [http-nio-8080-exec-6] DEBUG c.t.backend.security.JwtAuthFilter - incoming request: GET /favicon.ico
-2026-07-02 10:01:37.985 [http-nio-8080-exec-6] WARN  c.t.backend.security.JwtAuthFilter - Missing Bearer token
-2026-07-02 10:01:37.991 [http-nio-8080-exec-6] WARN  c.t.b.s.JwtAuthenticationEntryPoint - Unauthorized request : GET /favicon.ico

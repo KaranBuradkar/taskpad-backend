@@ -52,7 +52,7 @@
     <!-- ====================================== -->
     <!-- Development Profile                    -->
     <!-- ====================================== -->
-    <springProfile name="dev">
+    <springProfile name="dev,staging">
 
         <logger name="com.taskpad" level="DEBUG"/>
 

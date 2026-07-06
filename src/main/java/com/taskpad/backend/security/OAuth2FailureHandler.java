@@ -31,7 +31,7 @@ public class OAuth2FailureHandler implements AuthenticationFailureHandler {
         log.error("Authentification Failed", exception);
         response.sendRedirect(
                 frontendProperties.url() +
-                        "/login?error=oauth_failed"
+                        "/oauth2/failure?error=oauth_failed"
         );
     }
 }

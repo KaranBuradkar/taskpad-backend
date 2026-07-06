@@ -44,9 +44,9 @@ public class GlobalExceptionHandler {
     }
 
     @ExceptionHandler(Exception.class)
-    public ResponseEntity<String> handleUnexpected(Exception ex) {
-        log.debug("{ 'error': 'Exception', 'code': {}, 'message': {}}",
-                HttpStatus.BAD_REQUEST.value(), ex.getMessage());
+    public ResponseEntity<String> handleUnexpected(Exception e) {
+        log.error("{ 'error': 'Exception', 'code': {}, 'message': {}}",
+                HttpStatus.BAD_REQUEST.value(), e.getMessage(), e);
         return ResponseEntity.badRequest().body("Unexpected Error");
     }
 }

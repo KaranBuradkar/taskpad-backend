@@ -38,7 +38,7 @@ public class JwtAuthFilter extends OncePerRequestFilter {
             throws ServletException, IOException {
 
         try {
-            log.debug("incoming request: {} {}", request.getMethod(), request.getRequestURI());
+            log.info("incoming request: {} {}", request.getMethod(), request.getRequestURI());
 
             // 1. Skip if user already authenticated or request for public apis
             if (shouldSkip(request) || SecurityContextHolder.getContext().getAuthentication() != null) {

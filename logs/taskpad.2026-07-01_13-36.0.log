@@ -1,1 +1,0 @@
-2026-07-01 13:36:53.969 [http-nio-8080-exec-4] DEBUG c.t.b.e.GlobalExceptionHandler - { 'error': 'Exception', 'code': 400, 'message': No static resource favicon.ico for request '/favicon.ico'.}
